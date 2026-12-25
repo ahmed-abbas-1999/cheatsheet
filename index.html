@@ -344,7 +344,7 @@ function buildSite(){
 function showCat(catId){
   const cat=STRUCT.find(c=>c.id===catId);
   document.querySelectorAll('.mtab').forEach(b=>b.classList.toggle('active', b.dataset.cat===catId));
-  document.querySelectorAll('.subbar').forEach(b=>b.classList.toggle('active', b.id==='sb-'+catId));
+  document.querySelectorAll('#subBars > .subbar').forEach(b=>b.classList.toggle('active', b.id==='sb-'+catId));
   document.querySelectorAll('.cat-view').forEach(v=>v.classList.toggle('active', v.id==='cv-'+catId));
   const target = LAST[catId] || cat.items[0].id;
   showSub(catId, target);
